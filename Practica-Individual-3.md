@@ -1,0 +1,3 @@
+En aquesta pràctica hem començat a utilitzar VUE per fer un joc més complet i que tingui més sentit, on hem lligat les opcions amb el joc. El jugador pot seleccionar el nombre de parells de cartes i la dificultat del joc perquè així la puntuació baixi més de pressa i les cartes es mostrin menys temps al principi de la partida. 
+
+He trobat problemes en passar la informació de les opcions al joc, ja que no estic acostumat a aquest llenguatge i no sé com es fan la majoria de coses, tot i això, crec que me n'he sortit prou bé. Crec que a mesura que vagi avançant el semestre, dominaré més el llenguatge.
